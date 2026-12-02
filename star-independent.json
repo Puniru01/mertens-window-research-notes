@@ -1,0 +1,9 @@
+{
+  "nodes": 21876,
+  "local_pair_terms": 10746306,
+  "rough_upper": 80943017113,
+  "top_pairs_lower": 39098548800,
+  "top_triples_lower": 4236556462,
+  "pi_upper": 37607912018,
+  "slack": 25423
+}

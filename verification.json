@@ -1,0 +1,73 @@
+{
+  "lean-replay.json": {
+    "PrimeCountMillion": {
+      "exit": 0,
+      "seconds": 104.1,
+      "audit": [
+        "'PackedSieve.primeCounting_million' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "BitmapPrefix": {
+      "exit": 0,
+      "seconds": 24.65,
+      "audit": [
+        "'PackedSieve.certified_million_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "leanchecker PrimeCountMillion": {
+      "exit": 0,
+      "seconds": 146.97,
+      "audit": [
+        "replaying PrimeCountMillion"
+      ]
+    }
+  },
+  "batch16-replay.json": {
+    "compile": {
+      "exit": 0,
+      "seconds": 101.95,
+      "audit": [
+        "'PiStarProbe.p2_batch_row_0' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_1' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_2' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_3' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_4' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_5' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_6' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_7' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_8' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_9' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_10' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_11' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_12' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_13' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_14' does not depend on any axioms",
+        "'PiStarProbe.p2_batch_row_15' does not depend on any axioms"
+      ]
+    },
+    "leanchecker": {
+      "exit": 0,
+      "seconds": 143.73,
+      "audit": [
+        "replaying PiStarByteBatchSixteen"
+      ]
+    }
+  },
+  "bitmap-crosscheck.json": {
+    "compile": {
+      "exit": 0,
+      "seconds": 21.86,
+      "audit": [
+        "'MertensWindow.StarBitmapCheck.low_bits' depends on axioms: [propext]",
+        "'MertensWindow.StarBitmapCheck.truncated_bit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "leanchecker": {
+      "exit": 0,
+      "seconds": 86.0,
+      "audit": [
+        "replaying StarBitmapCheck"
+      ]
+    }
+  }
+}
